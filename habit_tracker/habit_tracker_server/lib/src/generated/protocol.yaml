@@ -1,0 +1,40 @@
+emailIdp:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+completion:
+  - markCompleted:
+  - undoCompletion:
+  - updateNote:
+  - getDailyProgress:
+  - getWeeklyProgress:
+  - getMonthlyProgress:
+dashboard:
+  - getDashboardSummary:
+  - getStatisticsReport:
+habitAuth:
+  - register:
+  - login:
+  - logout:
+habit:
+  - createHabit:
+  - updateHabit:
+  - toggleHabitActive:
+  - deleteHabit:
+  - getHabits:
+  - getHabitDetails:
+  - getHabitStatistics:
+profile:
+  - getProfile:
+  - updateProfile:
+reminder:
+  - getReminders:
+  - upsertReminder:
+  - deleteReminder:

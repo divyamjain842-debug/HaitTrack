@@ -1,0 +1,10 @@
+### Monthly progress summary including daily calendar cells and habit breakdown.
+class: MonthlyProgressSummary
+fields:
+  year: int
+  month: int
+  totalScheduled: int
+  totalCompleted: int
+  completionPercentage: double
+  days: List<CalendarDaySummary>
+  habitSummaries: List<HabitPeriodSummary>

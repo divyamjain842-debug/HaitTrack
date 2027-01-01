@@ -1,0 +1,24 @@
+### Daily completion record uniquely associated with a habit and calendar date.
+class: HabitCompletion
+table: habit_completion
+fields:
+  ### Parent habit ID.
+  habitId: int, relation(parent=habit, onDelete=Cascade)
+  ### Owner AuthUser UUID.
+  userId: UuidValue
+  ### Calendar date in YYYY-MM-DD format.
+  completedDate: String
+  ### Progress count recorded on this date.
+  completedCount: int, default=1
+  ### Whether the daily target count has been reached.
+  isCompleted: bool, default=true
+  ### Optional daily reflection or note.
+  note: String?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  habit_completion_unique_idx:
+    fields: habitId, completedDate
+    unique: true
+  habit_completion_user_date_idx:
+    fields: userId, completedDate

@@ -1,0 +1,16 @@
+### Aggregated dashboard payload computed from live PostgreSQL records.
+class: DashboardSummary
+fields:
+  date: String
+  userName: String
+  totalActiveHabits: int
+  todayScheduledCount: int
+  todayCompletedCount: int
+  todayPendingCount: int
+  dailyCompletionPercentage: double
+  bestCurrentStreak: int
+  bestOverallStreak: int
+  weeklyCompletionPercentage: double
+  weeklyPoints: List<WeeklyDayPoint>
+  todayHabits: List<HabitWithProgress>
+  recentActivity: List<ActivityItem>

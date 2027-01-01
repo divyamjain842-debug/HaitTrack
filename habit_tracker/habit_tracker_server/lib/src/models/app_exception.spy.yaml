@@ -1,0 +1,5 @@
+### Structured exception returned to clients for validation, auth, and business errors.
+exception: AppException
+fields:
+  message: String
+  code: String

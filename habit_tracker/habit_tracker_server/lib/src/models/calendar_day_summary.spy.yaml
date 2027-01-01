@@ -1,0 +1,11 @@
+### Calendar day status summary for monthly heatmap and calendar views.
+class: CalendarDaySummary
+fields:
+  date: String
+  scheduledCount: int
+  completedCount: int
+  missedCount: int
+  pendingCount: int
+  completionPercentage: double
+  ### Status value: completed, partial, missed, pending, or none.
+  status: String

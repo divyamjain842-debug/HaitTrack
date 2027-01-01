@@ -1,0 +1,11 @@
+### Detailed streak and completion statistics for a single habit.
+class: HabitStatistics
+fields:
+  habitId: int
+  currentStreak: int
+  longestStreak: int
+  totalCompletedDays: int
+  totalScheduledDays: int
+  missedDays: int
+  completionPercentage: double
+  recentCompletions: List<HabitCompletion>

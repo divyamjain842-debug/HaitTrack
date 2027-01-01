@@ -1,0 +1,24 @@
+### Reminder settings configured for an individual habit.
+class: HabitReminder
+table: habit_reminder
+fields:
+  ### Parent habit ID.
+  habitId: int, relation(parent=habit, onDelete=Cascade)
+  ### Owner AuthUser UUID.
+  userId: UuidValue
+  ### Reminder time in HH:mm (24h) format.
+  reminderTime: String
+  ### Whether this reminder is enabled.
+  isEnabled: bool, default=true
+  ### Optional override weekdays (1=Mon .. 7=Sun).
+  daysOfWeek: List<int>?
+  ### Optional custom reminder message.
+  message: String?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  habit_reminder_unique_habit_idx:
+    fields: habitId
+    unique: true
+  habit_reminder_user_idx:
+    fields: userId

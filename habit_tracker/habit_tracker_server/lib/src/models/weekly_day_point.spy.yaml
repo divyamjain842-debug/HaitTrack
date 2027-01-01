@@ -1,0 +1,8 @@
+### Completion summary for one day inside a weekly chart or trend.
+class: WeeklyDayPoint
+fields:
+  date: String
+  weekdayLabel: String
+  scheduledCount: int
+  completedCount: int
+  completionPercentage: double

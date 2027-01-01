@@ -1,0 +1,10 @@
+### Weekly progress summary with daily breakdown and per-habit progress.
+class: WeeklyProgressSummary
+fields:
+  weekStartDate: String
+  weekEndDate: String
+  totalScheduled: int
+  totalCompleted: int
+  completionPercentage: double
+  days: List<WeeklyDayPoint>
+  habitSummaries: List<HabitPeriodSummary>

@@ -1,0 +1,8 @@
+### Completion analytics aggregated by habit category.
+class: CategoryStat
+fields:
+  category: String
+  habitCount: int
+  completedCount: int
+  scheduledCount: int
+  completionPercentage: double

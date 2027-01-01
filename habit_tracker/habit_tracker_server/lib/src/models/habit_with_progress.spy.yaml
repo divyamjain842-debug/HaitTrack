@@ -1,0 +1,12 @@
+### Habit paired with completion status on a target date, streak metrics, and reminder.
+class: HabitWithProgress
+fields:
+  habit: Habit
+  isScheduledOnDate: bool
+  todayCompletion: HabitCompletion?
+  currentStreak: int
+  longestStreak: int
+  totalCompletedDays: int
+  missedDays: int
+  completionPercentage: double
+  reminder: HabitReminder?

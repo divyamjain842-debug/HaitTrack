@@ -1,0 +1,10 @@
+### Summary of scheduled, completed, pending, and missed habits for a single date.
+class: DailyProgressSummary
+fields:
+  date: String
+  totalScheduled: int
+  completedCount: int
+  pendingCount: int
+  missedCount: int
+  completionPercentage: double
+  items: List<HabitWithProgress>

@@ -1,0 +1,48 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    container_name: habit_tracker_postgres
+    ports:
+      - "8290:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: habit_tracker
+      POSTGRES_PASSWORD: "gLqpjuVzLqrLfS6siLdvsk1TPdTHw0Ho"
+    volumes:
+      - habit_tracker_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:6.2.6
+    container_name: habit_tracker_redis
+    ports:
+      - "8291:6379"
+    command: redis-server --requirepass "qkVhQc8bAUxVF4hWWXnIb0e04I6MpQb3"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    container_name: habit_tracker_postgres_test
+    ports:
+      - "9290:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: habit_tracker_test
+      POSTGRES_PASSWORD: "Q_P0jCjsFKwWVRd0VB5yBlQF5xHpabJ8"
+    volumes:
+      - habit_tracker_test_data:/var/lib/postgresql/data
+
+  redis_test:
+    image: redis:6.2.6
+    container_name: habit_tracker_redis_test
+    ports:
+      - "9291:6379"
+    command: redis-server --requirepass "nPlF0jLZc2duXP9ZgpvErJSw6k7OdU05"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+volumes:
+  habit_tracker_data:
+  habit_tracker_test_data:

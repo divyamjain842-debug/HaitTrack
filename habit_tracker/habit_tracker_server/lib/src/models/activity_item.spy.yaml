@@ -1,0 +1,11 @@
+### Recent habit completion activity entry shown on the dashboard.
+class: ActivityItem
+fields:
+  habitId: int
+  habitName: String
+  habitColorHex: String
+  completedDate: String
+  completedCount: int
+  targetCount: int
+  note: String?
+  updatedAt: DateTime

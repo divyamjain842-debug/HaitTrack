@@ -1,0 +1,37 @@
+### A tracked habit configured by a user.
+class: Habit
+table: habit
+fields:
+  ### Owner AuthUser UUID.
+  userId: UuidValue
+  ### Habit title.
+  name: String
+  ### Optional description or motivation.
+  description: String?
+  ### Category (Health, Fitness, Education, Productivity, Personal Development, Lifestyle, Other).
+  category: String
+  ### Frequency type: daily, weekly, weekdays, custom_weekly.
+  frequencyType: String
+  ### Selected weekdays (1=Mon .. 7=Sun) when frequencyType is weekdays.
+  selectedWeekdays: List<int>?
+  ### Target completions per week (for weekly / custom_weekly).
+  weeklyTargetCount: int, default=1
+  ### Target completion count per scheduled day.
+  targetCount: int, default=1
+  ### Optional unit label (e.g. glasses, mins, pages).
+  unitLabel: String?
+  ### Start date in YYYY-MM-DD format.
+  startDate: String
+  ### Hex color string (e.g. #2E7D32).
+  colorHex: String
+  ### Icon key name.
+  iconName: String, default='check_circle'
+  ### Whether the habit is currently active.
+  isActive: bool, default=true
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  habit_user_idx:
+    fields: userId
+  habit_user_active_idx:
+    fields: userId, isActive

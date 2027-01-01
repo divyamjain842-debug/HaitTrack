@@ -1,0 +1,28 @@
+### User profile and application preferences linked to an authenticated Serverpod user.
+class: UserProfile
+table: habit_user_profile
+fields:
+  ### The authenticated Serverpod AuthUser UUID.
+  authUserId: UuidValue
+  ### Display name shown on the dashboard and profile.
+  fullName: String
+  ### User email address.
+  email: String
+  ### Optional short motivational bio or motto.
+  bio: String?
+  ### Target number of daily habits the user aims to complete.
+  dailyGoalTarget: int, default=5
+  ### IANA timezone identifier or label.
+  timezone: String, default='UTC'
+  ### Global reminder toggle.
+  notificationsEnabled: bool, default=true
+  ### Default daily reminder time in HH:mm (24h) format.
+  defaultReminderTime: String, default='08:00'
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  habit_user_profile_auth_idx:
+    fields: authUserId
+    unique: true
+  habit_user_profile_email_idx:
+    fields: email

@@ -1,0 +1,10 @@
+.dart_tool/
+.packages
+build/
+pubspec_overrides.yaml
+**/config/passwords.yaml
+**/web/app/
+**/.serverpod/
+**/.dart_tool/
+**/build/
+*.log

@@ -1,0 +1,13 @@
+### Comprehensive statistics and analytics report across all user habits.
+class: StatisticsReport
+fields:
+  totalHabits: int
+  activeHabits: int
+  totalCompletionsAllTime: int
+  overallCompletionRate: double
+  bestCurrentStreak: int
+  bestLongestStreak: int
+  bestHabitName: String?
+  categoryStats: List<CategoryStat>
+  weeklyTrend: List<WeeklyDayPoint>
+  habitRankings: List<HabitPeriodSummary>

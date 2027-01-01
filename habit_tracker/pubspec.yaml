@@ -1,0 +1,15 @@
+name: _
+publish_to: none
+
+environment:
+  sdk: '^3.12.2'
+
+workspace:
+  - habit_tracker_client
+  - habit_tracker_server
+  - habit_tracker_flutter
+
+dependency_overrides:
+  postgres: 3.8.0
+
+

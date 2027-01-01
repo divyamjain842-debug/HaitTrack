@@ -1,0 +1,9 @@
+### Per-habit completion progress over a week, month, or report period.
+class: HabitPeriodSummary
+fields:
+  habit: Habit
+  scheduledCount: int
+  completedCount: int
+  targetCount: int
+  completionPercentage: double
+  currentStreak: int
